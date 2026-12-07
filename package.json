@@ -1,0 +1,35 @@
+{
+  "name": "pg-migration-lint-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency PostgreSQL zero-downtime migration lock linter, safe rewrite advisor, and MCP server",
+  "type": "module",
+  "license": "MIT",
+  "author": "Khang Le <levuminhkhang@gmail.com>",
+  "homepage": "https://github.com/khanglvm/pg-migration-lint-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/khanglvm/pg-migration-lint-mcp.git"
+  },
+  "bin": {
+    "pg-migration-lint": "./bin/pg-migration-lint.mjs",
+    "pg-migration-lint-mcp": "./bin/pg-migration-lint-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "bench": "node ./bench/hazard-benchmark.mjs",
+    "mcp": "node ./bin/pg-migration-lint-mcp.mjs"
+  },
+  "keywords": [
+    "postgresql",
+    "postgres",
+    "migrations",
+    "zero-downtime",
+    "linter",
+    "mcp",
+    "sql",
+    "locks"
+  ]
+}
