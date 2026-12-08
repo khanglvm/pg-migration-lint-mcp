@@ -68,6 +68,10 @@ Add to Claude Desktop, Cursor, or any stdio MCP host so coding agents lint gener
 
 Tools exposed: `pg_lint_migration` and `pg_list_lock_rules`.
 
+## Glama MCP server listing
+
+Inspect this server on [Glama MCP Servers](https://glama.ai/mcp/servers/khanglvm/pg-migration-lint-mcp) to browse its tools, check its quality score, or test it online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
