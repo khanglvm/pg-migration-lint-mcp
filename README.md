@@ -1,4 +1,6 @@
 # pg-migration-lint-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-khanglvm-pg-migration-lint-mcp-4591b6b6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-khanglvm-pg-migration-lint-mcp-4591b6b6)
+
 
 Zero-dependency PostgreSQL migration lock linter, safe expand/contract rewrite advisor, and Model Context Protocol (MCP) server. Runs as a CI command-line tool or stdio MCP server on Node.js 20+ with no external npm packages.
 
